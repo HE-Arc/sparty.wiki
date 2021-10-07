@@ -1,1 +1,0 @@
-Et Sparty pour le show
