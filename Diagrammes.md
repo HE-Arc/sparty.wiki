@@ -2,4 +2,4 @@
 ![Schéma interaction](https://i.imgur.com/GEc2PrS.png)
 
 ## Schéma entités-relations
-![Entités-relations](https://imgur.com/a/h2U19l6)
+![Entités-relations](https://i.imgur.com/WMrz3WE.png)
