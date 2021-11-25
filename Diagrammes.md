@@ -3,4 +3,4 @@
 
 ## Schéma entités-relations
 ![Entités-relations](https://i.imgur.com/WMrz3WE.png)
-![](https://i.imgur.com/kQPcV83.png)
+![](https://i.imgur.com/ESjfO3Y.png)
